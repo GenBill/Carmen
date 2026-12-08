@@ -1,15 +1,15 @@
 {
-  "last_update": "2026-12-08T05:20:35.893394",
-  "last_update_readable": "2026-12-08 05:20:35",
-  "content_hash": "212ccf7eb3a59e8a0a74a63948638593",
+  "last_update": "2026-12-08T21:04:26.447861",
+  "last_update_readable": "2026-12-08 21:04:26",
+  "content_hash": "3cbba5bfc2f8d3a3702dd3d9f55ccaee",
   "html_file": "docs/index.html",
-  "html_file_size": 8984,
-  "market_status": "🌙 盘后时段（缓存缓冲）",
-  "update_time": "2026-12-07 16:17:28 EST",
+  "html_file_size": 8963,
+  "market_status": "⏰ 盘前时段",
+  "update_time": "2026-12-08 08:00:49 EST",
   "mode": "盘前/盘后模式",
   "stats": {
-    "total_scanned": 1963,
-    "success_count": 1955,
+    "total_scanned": 1964,
+    "success_count": 1956,
     "signal_count": 87,
     "blacklist_count": 0,
     "stocks_displayed": 87
