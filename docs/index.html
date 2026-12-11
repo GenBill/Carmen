@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta data-hash="01fef3ca12464936c797ea0eae114523">
+    <meta data-hash="cc73e454a259d6d7595120fbe952d694">
     <title>Carmen Stock Scanner - 美股监控</title>
     <script src="https://cdn.jsdelivr.net/npm/ansi_up@5.2.1/ansi_up.min.js"></script>
     <style>
@@ -154,13 +154,13 @@
         <!-- AI分析结果部分 -->
         
         
-        <div class="upload-time">📤 上传时间: 2026-12-11 05:15:46</div>
+        <div class="upload-time">📤 上传时间: 2026-12-11 21:10:20</div>
     </div>
     <script>
         // 使用ansi_up将ANSI颜色代码转换为HTML
         const ansi_up = new AnsiUp();
-        const terminalOutput = `🌙 盘后时段（缓存缓冲） | 盘前/盘后模式 | 2026-12-10 16:12:06 EST
-查询 1965 只股票 | RSI8 | MACD(8,17,9) | 缓存1036分钟
+        const terminalOutput = `⏰ 盘前时段 | 盘前/盘后模式 | 2026-12-11 08:06:01 EST
+查询 1964 只股票 | RSI8 | MACD(8,17,9) | 缓存82分钟
 
 ========================================================================================================================
  股票  |   价格涨跌幅    |      量比      |   RSI (前 → 今)   |             MACD指标              |       信号       
@@ -186,7 +186,7 @@ QQQ    | $635.09 [92m -1.82%[0m | 量比:[97m   106.1%[0m | RSI:  47.9 [92m
 GLD    | $338.62 [92m -2.32%[0m | 量比:[97m    91.1%[0m | RSI:  63.5 [92m↓[0m 44.8 | DIF:[92m -0.96[0m DEA:[92m -3.77[0m 斜率: [92m-0.66[0m | 
 SLV    |  $39.49 [92m -3.52%[0m | 量比:[97m    98.5%[0m | RSI:  59.6 [92m↓[0m 42.2 | DIF:[92m -0.48[0m DEA:[92m -1.04[0m 斜率: [92m-0.15[0m | 
 ========================================================================================================================
-⚠️ 本轮查询: 成功 1956 | 失败 9
+⚠️ 本轮查询: 成功 1956 | 失败 8
 🔔 本次扫描发现 94 个信号！`;
         const html = ansi_up.ansi_to_html(terminalOutput);
         document.getElementById('output').innerHTML = html;
